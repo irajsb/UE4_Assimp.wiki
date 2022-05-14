@@ -11,7 +11,7 @@
 
 ## Step 3 : Build Assimp:
 - Open the `Plugins\UE4_Assimp\Source\ThirdParty\UE_AssimpLibrary\assimp\` Directory and open a terminal and run :  
-`cmake CMakeLists.txt`
+`cmake CMakeLists.txt -DLIBRARY_SUFFIX:STRING=`
 - Open the generated project files (.sln file in windows platform )
 - Select Release build configuration and build the soltuion 
 ## Step 4 : Build Unreal Project
