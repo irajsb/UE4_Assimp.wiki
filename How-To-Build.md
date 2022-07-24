@@ -16,3 +16,12 @@
 - Select Release build configuration x64 and build the soltuion 
 ## Step 4 : Build Unreal Project
 - open solution file in root folder of the project and rebuild the project .
+
+---
+## MacOS Example:
+Instead of commands at step 3 use 
+`
+cmake CMakeLists.txt -DLIBRARY_SUFFIX:STRING=
+-DCMAKE_OSX_ARCHITECTURES=x86_64
+-DCMAKE_OSX_DEPLOYMENT_TARGET=10.15
+`
